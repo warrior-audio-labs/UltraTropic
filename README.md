@@ -1,10 +1,6 @@
 # Ultra Tropic
 
-<!-- OWNER DESCRIPTION TEXT GOES HERE: the module owner will type/paste the
-     description of what this module is. The agent replaces this comment block
-     with that verbatim text. Everything below is written by the agent. -->
-
-_Placeholder — module description to be supplied by the owner._
+This is Ultratropic, a plug-in for VCV Rack. I looked in VCV rack for an accessible arpeggiator, but a lot of them were not accessible with rack access.I also wanted one that could generate its own patterns, as opposed to just taking input from other sources.So I built Ultratropic.It is feature packed and feature complete. Its main purpose is as an arpeggiator: it has lots of different styles and patterns to choose from.It is completely compatible with rack access and should be also accessible to those blind users using screen readers. It was vibe coded with AI, open code specifically. I am not a software developer and I do not claim to be. If you are a user feel free to go ahead and enjoy the plugin and report any bugs or errors that you find. And if you are a developer and feel that you can make a meaningful improvement to the plugin, then please feel free to submit your contributions for review.
 
 An accessible generative arpeggiator for VCV Rack, built RackAccess-first for
 a blind VoiceOver live performer. It can generate its own note patterns from a
