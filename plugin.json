@@ -1,0 +1,27 @@
+{
+  "slug": "UltraTropic",
+  "name": "UltraTropic",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/UltraTropic",
+  "manualUrl": "https://github.com/warrior-audio-labs/UltraTropic",
+  "sourceUrl": "https://github.com/warrior-audio-labs/UltraTropic",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "UltraTropic",
+      "name": "Ultra Tropic",
+      "description": "Accessible generative arpeggiator with stored and live pattern engines, chord mode, and full CV control for RackAccess.",
+      "tags": [
+        "Sequencer",
+        "Arpeggiator",
+        "Utility"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="380" viewBox="0 0 420 380">
+<rect width="420" height="380" fill="#1f2630"/>
+<rect x="1" y="1" width="418" height="378" fill="none" stroke="#4a5560"/>
+<text x="335" y="14" font-family="Arial, sans-serif" font-size="10" fill="#f0f0f0" text-anchor="middle" font-weight="bold">Ultra Tropic</text>
+<text x="45" y="20" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Pitch source</text>
+<text x="110" y="20" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Run</text>
+<text x="165" y="20" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Panic</text>
+<text x="50" y="56" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Tempo</text>
+<text x="130" y="56" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Division</text>
+<text x="205" y="56" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Length</text>
+<text x="285" y="56" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Swing</text>
+<text x="45" y="116" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Shape</text>
+<text x="115" y="116" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Character</text>
+<text x="185" y="116" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Density</text>
+<text x="255" y="116" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Probability</text>
+<text x="325" y="116" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Randomness</text>
+<text x="390" y="116" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Mutation</text>
+<text x="45" y="150" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Shift</text>
+<text x="120" y="150" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Shift bars</text>
+<text x="190" y="150" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Lock</text>
+<text x="260" y="150" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Regen</text>
+<text x="330" y="150" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Reset</text>
+<text x="45" y="184" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Root</text>
+<text x="115" y="184" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Scale</text>
+<text x="185" y="184" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Oct range</text>
+<text x="255" y="184" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Oct shift</text>
+<text x="330" y="184" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Chord</text>
+<text x="50" y="218" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Transpose</text>
+<text x="110" y="218" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Unit</text>
+<text x="155" y="218" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Up</text>
+<text x="190" y="218" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Down</text>
+<text x="250" y="218" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Tr CV amt</text>
+<text x="330" y="218" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Chord type</text>
+<text x="70" y="252" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Gate len</text>
+<text x="140" y="252" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Tie</text>
+<text x="215" y="252" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Velocity</text>
+<text x="32" y="289" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Clock</text>
+<text x="84" y="289" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Run</text>
+<text x="136" y="289" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Reset</text>
+<text x="188" y="289" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Gate</text>
+<text x="240" y="289" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Pitch</text>
+<text x="292" y="289" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Regen trig</text>
+<text x="344" y="289" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Tempo CV</text>
+<text x="396" y="289" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Transp CV</text>
+<text x="32" y="321" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Length CV</text>
+<text x="84" y="321" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Div CV</text>
+<text x="136" y="321" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Density CV</text>
+<text x="188" y="321" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Prob CV</text>
+<text x="240" y="321" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Rand CV</text>
+<text x="292" y="321" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Swing CV</text>
+<text x="344" y="321" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Oct CV</text>
+<text x="396" y="321" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Mut CV</text>
+<text x="32" y="353" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Dir CV</text>
+<text x="84" y="353" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Vel CV</text>
+<text x="136" y="353" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Pitch out</text>
+<text x="188" y="353" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Gate out</text>
+<text x="240" y="353" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Vel out</text>
+<text x="292" y="353" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">End patt</text>
+<text x="344" y="353" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Clock out</text>
+</svg>
